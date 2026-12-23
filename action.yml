@@ -10,7 +10,7 @@ inputs:
     required: false
     default: ""
   prompt-file:
-    description: "Prompt file path relative to the repository root. Mutually exclusive with `prompt`. Omit both for setup only."
+    description: "Prompt file path relative to the workflow workspace (`github.workspace`), not `working-directory`. Mutually exclusive with `prompt`. Omit both for setup only."
     required: false
     default: ""
   output-file:
